@@ -13,3 +13,6 @@
   gibi rutin işler otomatik yapılır. Yalnızca büyük değişiklik/silme onay gerektirir.
 - **GitHub canonical:** Tüm hafıza dosyaları ve önemli içerik GitHub'da tutulur;
   oturum kapanınca veya başka ZEKA'ya aktarınca kayıp olmaz.
+- **2027-01-01 — SaaS dönüşümü:** Proje SaaS benzeri, Supabase tabanlı yapılacak.
+  Veri kaybı yok — silme = arşivle (soft delete). Şimdiki kullanıcılar: tek emlak ofisi,
+  3-4 kişi (admin + üye rolleri). ileriye yönelik multi-tenant (farklı firmalar) mimarisi.

@@ -19,3 +19,8 @@
 - **2027-01-01 — Web panel karari:** Tampermonkey yerine **ortak web panel** (website)
   kullanilacak; herkes brauzerden baglanip ayni veriyi kullansin. Barintirma = **GitHub Pages**.
   Tampermonkey isareti yalnizca Sahibinden'den ilan cekmek icin kaliyor; veri Supabase'e gonderilecek.
+- **2027-01-01 — SaaS starter:** Dennisonbertram/multi-tenant-saas-starter temeli
+  (Next.js 15 + Postgres + built-in auth + multi-tenant) klonlandı, `saas-app/` adı altında
+  ana repo'ya taşındı. Portföy paneli (İlanlar + Lead Takip) buna entegre edildi.
+  Supabase DB yerine **yerel embedded Postgres** (pgserver) kullanılıyor — sandbox
+  ağ kısıtlaması nedeniyle Supabase'e doğrudan bağlantı kapalı.

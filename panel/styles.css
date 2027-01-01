@@ -1,0 +1,36 @@
+:root { --bg:#0f172a; --card:#1e293b; --acc:#38bdf8; --ok:#22c55e; --warn:#f59e0b; --danger:#ef4444; }
+* { box-sizing:border-box; }
+body { font-family: system-ui, sans-serif; margin:0; background:var(--bg); color:#e2e8f0; }
+.hidden { display:none !important; }
+header { display:flex; align-items:center; gap:16px; padding:12px 20px; background:var(--card); flex-wrap:wrap; }
+header h1 { font-size:18px; margin:0; }
+nav button { background:transparent; color:var(--acc); border:1px solid transparent; padding:6px 10px; border-radius:6px; cursor:pointer; }
+nav button:hover { border-color:var(--acc); }
+#userInfo { margin-left:auto; color:#94a3b8; font-size:13px; }
+#logoutBtn { background:var(--danger); border:0; color:#fff; padding:6px 12px; border-radius:6px; cursor:pointer; }
+main { padding:20px; max-width:1100px; margin:auto; }
+section h2 { margin:0 0 12px; }
+.auth-box { max-width:380px; margin:60px auto; background:var(--card); padding:24px; border-radius:12px; display:flex; flex-direction:column; gap:8px; }
+input, select { padding:10px; border-radius:8px; border:1px solid #334155; background:#0b1220; color:#e2e8f0; width:100%; }
+button { padding:10px 14px; border:0; border-radius:8px; background:var(--acc); color:#082f49; font-weight:600; cursor:pointer; }
+#addListingBtn, #addLeadBtn { background:var(--ok); color:#052e16; }
+.filters { display:flex; gap:10px; margin:10px 0; }
+.card { background:var(--card); border-radius:10px; padding:14px; margin-bottom:10px; }
+.card h4 { margin:0 0 6px; }
+.card .meta { font-size:13px; color:#94a3b8; }
+.badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; }
+.badge.active { background:var(--ok); color:#052e16; }
+.badge.sold { background:var(--warn); color:#451a03; }
+.badge.cancelled { background:var(--danger); color:#fff; }
+.badge.archived { background:#64748b; color:#fff; }
+.badge.new { background:var(--acc); color:#082f49; }
+.badge.deal, .badge.closed { background:var(--ok); color:#052e16; }
+.card-actions { margin-top:10px; display:flex; gap:8px; }
+.card-actions button { padding:5px 10px; font-size:13px; }
+.btn-danger { background:var(--danger); color:#fff; }
+.modal { position:fixed; inset:0; background:rgba(0,0,0,.6); display:flex; align-items:center; justify-content:center; }
+.modal-box { background:var(--card); padding:20px; border-radius:12px; min-width:340px; max-width:90vw; }
+.modal-box form { display:flex; flex-direction:column; gap:10px; margin:12px 0; }
+.modal-box label { font-size:13px; color:#94a3b8; }
+#modalCancel { background:#475569; color:#fff; }
+.msg { color:var(--warn); font-size:13px; min-height:18px; }

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portföy Avcısı — Ofis Paneli</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="topbar" class="hidden">
+    <h1>Portföy Avcısı</h1>
+    <nav>
+      <button data-view="listings">İlanlar</button>
+      <button data-view="leads">Lead Takip</button>
+      <button data-view="users">Kullanıcılar</button>
+      <button data-view="audit">Audit</button>
+    </nav>
+    <span id="userInfo"></span>
+    <button id="logoutBtn">Çıkış</button>
+  </header>
+
+  <main>
+    <!-- Giriş / Kayıt -->
+    <section id="authView" class="auth-box">
+      <h2>Giriş Yap</h2>
+      <input id="loginEmail" type="email" placeholder="E-posta" autocomplete="username">
+      <input id="loginPass" type="password" placeholder="Şifre" autocomplete="current-password">
+      <button id="loginBtn">Giriş</button>
+      <p id="authMsg"></p>
+      <h2>Kayıt Ol</h2>
+      <input id="regName" type="text" placeholder="Ad Soyad">
+      <input id="regEmail" type="email" placeholder="E-posta">
+      <input id="regPass" type="password" placeholder="Şifre" autocomplete="new-password">
+      <button id="regBtn">Kayıt</button>
+      <p id="regMsg"></p>
+    </section>
+
+    <!-- İlanlar -->
+    <section id="listingsView" class="hidden">
+      <h2>İlanlar</h2>
+      <button id="addListingBtn">İlan Ekle</button>
+      <div class="filters">
+        <input id="searchInput" type="text" placeholder="Ara...">
+        <select id="statusFilter">
+          <option value="">Tümü</option>
+          <option value="active">Aktif</option>
+          <option value="sold">Satildi</option>
+          <option value="cancelled">İptal</option>
+        </select>
+      </div>
+      <div id="listingList"></div>
+    </section>
+
+    <!-- Lead Takip -->
+    <section id="leadsView" class="hidden">
+      <h2>Lead Takip</h2>
+      <button id="addLeadBtn">Lead Ekle</button>
+      <div id="leadList"></div>
+    </section>
+
+    <!-- Kullanıcılar -->
+    <section id="usersView" class="hidden">
+      <h2>Kullanıcılar</h2>
+      <div id="userList"></div>
+    </section>
+
+    <!-- Audit -->
+    <section id="auditView" class="hidden">
+      <h2>Audit Log</h2>
+      <div id="auditList"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h3 id="modalTitle"></h3>
+      <form id="modalForm"></form>
+      <button id="modalCancel">Kapat</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

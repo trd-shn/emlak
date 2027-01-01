@@ -7,6 +7,11 @@
 - **Supabase:** Proje = `portfoy-avisi` (ref: `thmmbahnxwzoddebqusy`, region eu-central-1, free).
   **tardigradsoftware projesine DOKUNMAYIN** — ayrı önemli proje.
   Tablolar: profiles (admin/member), listings (soft delete), leads (soft delete), audit_log.
+  Admin: `sahin.1453@gmail.com` (şifre hafızada saklanmaz — Supabase panelinde).
+- **Web panel:** `panel/` dizininde (index.html, app.js, styles.css, config.js).
+  Yerinde çalışıyor (port 8000). **GitHub Pages:** gh token'da Pages yetki yok (403) —
+  etkinleştirmeıyor; kullanıcı repo Settings → Pages'ten "arena/da5334a2-emlak / panel"
+  seçeneğini etkinleştirebilir.
 
 ## Karar Özeti
 - Deneme limiti 2; onaylı değişim flow'u (bkz. RULES.md).

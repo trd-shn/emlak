@@ -5,9 +5,11 @@ Sahibinden emlak ilanı için lead/portföy takip paneli + Tampermonkey eklentis
 Bot değildir; yalnızca kullanıcının açık sayfasında görünen ilanları okur.
 
 ## Hedef (2027-01-01 güncel)
-SaaS benzeri, Supabase tabanlı profesyonel sistem: çok kullanıcı, admin/üye rolleri.
+SaaS benzeri, Supabase tabanlı **ortak web panel** (website): çok kullanıcı,
+admin/üye rolleri, herkes browser'dan aynı veriye bağlanır. Barındırma: GitHub Pages.
 Şimdi tek emlak ofisi (3-4 kişi); ileride multi-tenant (farklı firmalar).
 Veri kaybı yok — tüm silme işlemleri soft delete (arşivleme).
+Tampermonkey yalnızca Sahibinden'den ilan çekmek için.
 
 ## Teknik Mimari
 | Bileşen | Yeri | İşlev |

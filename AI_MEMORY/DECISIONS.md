@@ -16,3 +16,6 @@
 - **2027-01-01 — SaaS dönüşümü:** Proje SaaS benzeri, Supabase tabanlı yapılacak.
   Veri kaybı yok — silme = arşivle (soft delete). Şimdiki kullanıcılar: tek emlak ofisi,
   3-4 kişi (admin + üye rolleri). ileriye yönelik multi-tenant (farklı firmalar) mimarisi.
+- **2027-01-01 — Web panel karari:** Tampermonkey yerine **ortak web panel** (website)
+  kullanilacak; herkes brauzerden baglanip ayni veriyi kullansin. Barintirma = **GitHub Pages**.
+  Tampermonkey isareti yalnizca Sahibinden'den ilan cekmek icin kaliyor; veri Supabase'e gonderilecek.
